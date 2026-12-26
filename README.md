@@ -2,7 +2,7 @@
 
 **[Play POV World in your browser →](https://xpomodz.github.io/pov-world/)**
 
-[![POV World at Nightfall Square](pov-world.jpg)](https://xpomodz.github.io/pov-world/)
+[![Play POV World — club, rooftop duel, penthouse, aquarium and pool](POV-World-Showcase.png)](https://xpomodz.github.io/pov-world/)
 
 Choose **Play solo**, style your character, then select **Save & enter**. You start with 1,500 in-game coins and three crates. Open **More → Crates** to see what’s inside.
 
