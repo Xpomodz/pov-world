@@ -1,0 +1,1 @@
+export{a as validate}from"./worldFormat-CRDf26Sg.js";import"./World-CQEsUeiN.js";
