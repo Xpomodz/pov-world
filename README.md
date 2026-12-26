@@ -4,14 +4,18 @@
 
 [![Play POV World — club, rooftop duel, penthouse, aquarium and pool](POV-World-Showcase.png)](https://xpomodz.github.io/pov-world/)
 
-Choose **Play solo**, style your character, then select **Save & enter**. You start with 1,500 in-game coins and three crates. Open **More → Crates** to see what’s inside.
+For a quick expedition, choose **Play The Drain**. You enter with the starter katana. Select **Start pump** to walk to your first objective. Open **Quests** to follow the route or travel by ferry. Use **Evac** to walk to the exit and again to bank your haul.
+
+To explore the city, choose **Play solo**, style your character, then select **Save & enter**. You start with 1,500 in-game coins and three crates. Open **More → Crates** to see what’s inside.
 
 - Tap the ground to walk, or use WASD or the arrow keys.
-- Open **Map** to visit the club, try the Arena against Echo, or take a trip to Glass Tide.
+- Open **Map** to visit the club, travel to Glass Tide or enter the Underworld through the Red Gate.
 - In Nightfall Square, open **More → Arcade** for quick games.
 - Open **Inventory** to change your look. Visit the neighborhood to find a home and decorate it.
 
-On a keyboard, **M** opens the map, **I** opens inventory, **H** opens the player hub, and **K** opens the workshop.
+The Underworld has four districts with 36 neighborhoods and 20 quests. From the Red Gate, choose The Drain, Chrome Alley, The Ossuary or Lantern Row. Scroll or pinch to zoom. On the street, **J** opens your quests, **B** opens your pack and **F** takes you to the nearest exit.
+
+In the city, **M** opens the map, **I** opens inventory, **H** opens the player hub, and **K** opens the workshop.
 
 This single-player showcase runs in your browser. No account or installation is required. Progress is saved in the same browser on this device. Clearing site data will erase it. Multiplayer, trading and live radio are unavailable here.
 
