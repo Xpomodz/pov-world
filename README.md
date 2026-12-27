@@ -4,6 +4,14 @@
 
 [![Play POV World — club, rooftop duel, penthouse, aquarium and pool](POV-World-Showcase.png)](https://xpomodz.github.io/pov-world/)
 
+### Choose a character
+
+Choose **Visit Pulse → Moves → Model**. Pick **Classic** to use your existing avatar or **Anime** to try one of six characters. Use the arrows to choose a character. Select **Fit** to adjust their proportions and **Outfit** to return to the clothes. Rotate the preview to inspect all eight directions, then choose **Use model**. Your choice stays in this browser. Switching models keeps your Classic wardrobe intact.
+
+- **Street** lets you mix three tops with four bottoms and choose an accent color. **Encore**, **Midnight** and **Rehearsal** each have a complete look for every character.
+- Both models can use **Moves → Idle** for a new stance. Try **Look around**, **On beat** or **Guard**. Under **Dance → Party**, try **Shoulder pop**, **Double tap**, **Orbit** and **Heel pop**. **Snapshot** is under **Emotes**.
+- You can also change models under **Inventory → Avatar → Appearance → Character model**. The full wardrobe, guest characters and special interactions use Classic.
+
 ### A night at Pulse
 
 Choose **Visit Pulse** to start on the dance floor with 47 simulated guests. Try a move with **Moves → Dance → Party**. Head down through **Square** to reach the shops. Walk up to the Pulse doors to come back.
