@@ -19,6 +19,7 @@ To explore the city, choose **Play solo**, style your character, then select **S
 - Tap the ground to walk, or use WASD or the arrow keys.
 - Open **Map** to visit the club, travel to Glass Tide or enter the Underworld through the Red Gate.
 - In Nightfall Square, open **More → Arcade** for quick games.
+- Open **Moves → Dance → Party** to try Spinback, Bass drop and Switch step. Use the camera button to switch between automatic turns, front and rear views. In the avatar editor, choose **Appearance → Body type** to adjust the proportions of Hourglass and Full curves.
 - Open **Inventory** to change your look. Visit the neighborhood to find a home and decorate it.
 
 The Underworld has four districts with 36 neighborhoods and 20 quests. From the Red Gate, choose The Drain, Chrome Alley, The Ossuary or Lantern Row. Scroll or pinch to zoom. On the street, **J** opens your quests, **B** opens your pack and **F** takes you to the nearest exit.
