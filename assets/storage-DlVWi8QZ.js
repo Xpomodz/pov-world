@@ -1,1 +1,0 @@
-export{a as validate}from"./worldFormat-DaN7U4cG.js";import"./World-DG8R1s1b.js";

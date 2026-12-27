@@ -4,7 +4,24 @@
 
 [![Play POV World — club, rooftop duel, penthouse, aquarium and pool](POV-World-Showcase.png)](https://xpomodz.github.io/pov-world/)
 
+### A night at Pulse
+
+Choose **Visit Pulse** to start on the dance floor with 47 simulated guests. Try a move with **Moves → Dance → Party**. Walk past the booths for the bar, pool table and balcony. Head down through **Square** to reach the shops. Walk up to the Pulse doors to come back.
+
+**Hold the left mouse button on open ground to walk.** Move the pointer to steer and release to stop. On a phone, hold a finger on the ground. A short click or tap sends your character all the way to that spot. You can also walk with WASD or the arrow keys.
+
+Open **More → Settings** to change the camera or turn off simulated guests.
+
+- **Close** follows your steps. It’s the default.
+- **Wide** shows the whole floor.
+- **Social** keeps a guest in view while you walk. Choose a name or tap someone on the floor.
+- **Interactive** lets you drag to look around and pinch or scroll to zoom. Try **Look at** or **Photo mode**. A tap or Escape brings back the controls. While using this camera, tap to walk or hold the right mouse button to steer.
+
+### Hunt in the Underworld
+
 For a quick expedition, choose **Play The Drain**. You enter with the starter katana. Select **Start pump** to walk to your first objective. Open **Quests** to follow the route or travel by ferry. Use **Evac** to walk to the exit and again to bank your haul.
+
+Open **Quests → Street contacts** for a hunt, medical help, a way to shake a pursuit or a challenge. Each of the four districts has its own contacts and two kinds of creatures. Hold the left mouse button on open pavement to steer, or click a person or doorway to approach it.
 
 ### Search the painted streets
 
@@ -16,7 +33,6 @@ Across the four districts you can investigate 44 rooms and 185 objects. On later
 
 To explore the city, choose **Play solo**, style your character, then select **Save & enter**. You start with 1,500 in-game coins and three crates. Open **More → Crates** to see what’s inside.
 
-- Tap the ground to walk, or use WASD or the arrow keys.
 - Open **Map** to visit the club, travel to Glass Tide or enter the Underworld through the Red Gate.
 - In Nightfall Square, open **More → Arcade** for quick games.
 - Open **Moves → Dance → Party** to try Spinback, Bass drop and Switch step. Use the camera button to switch between automatic turns, front and rear views. In the avatar editor, choose **Appearance → Body type** to adjust the proportions of Hourglass and Full curves.
