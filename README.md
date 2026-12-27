@@ -6,6 +6,14 @@
 
 For a quick expedition, choose **Play The Drain**. You enter with the starter katana. Select **Start pump** to walk to your first objective. Open **Quests** to follow the route or travel by ferry. Use **Evac** to walk to the exit and again to bank your haul.
 
+### Search the painted streets
+
+Tap **Look** or press **L** and choose **Pump workshop**. Read the clue beneath the painting and search the matching object. **Show spots** labels the things you can check. Pull papers aside, then drag a find to the bag or select **Take**. Matching items stack in one slot. Use **Take 1** to split a stack.
+
+Across the four districts you can investigate 44 rooms and 185 objects. On later streets, a find inside can reveal a second hiding place outside. Follow the clue and tap the detail in the street. The hiding places can change when the room restocks.
+
+### Explore the city
+
 To explore the city, choose **Play solo**, style your character, then select **Save & enter**. You start with 1,500 in-game coins and three crates. Open **More → Crates** to see what’s inside.
 
 - Tap the ground to walk, or use WASD or the arrow keys.
