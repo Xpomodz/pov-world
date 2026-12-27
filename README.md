@@ -6,7 +6,9 @@
 
 ### A night at Pulse
 
-Choose **Visit Pulse** to start on the dance floor with 47 simulated guests. Try a move with **Moves → Dance → Party**. Walk past the booths for the bar, pool table and balcony. Head down through **Square** to reach the shops. Walk up to the Pulse doors to come back.
+Choose **Visit Pulse** to start on the dance floor with 47 simulated guests. Try a move with **Moves → Dance → Party**. Head down through **Square** to reach the shops. Walk up to the Pulse doors to come back.
+
+**Pulse Balcony** has a bigger deck overlooking the city. Take the stairs in the top right of Pulse or choose **Map → Pulse Balcony**. On the balcony, open **Map** to walk to either lounge, the bar, pool, blackjack, roulette, the poker room or the stairs back to Pulse. Tap a free seat to sit with a friend.
 
 **Hold the left mouse button on open ground to walk.** Move the pointer to steer and release to stop. On a phone, hold a finger on the ground. A short click or tap sends your character all the way to that spot. You can also walk with WASD or the arrow keys.
 
